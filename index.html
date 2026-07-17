@@ -1,202 +1,24 @@
 <!doctype html>
-<html lang="cs">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Účto v kapse – moderní layout</title>
-  <meta name="description" content="Účto v kapse – moderní, svěží rozložení. Účetnictví a daně pro OSVČ bez stresu: služby, proces, ceny, kontakt.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@700;800&family=Inter:wght@400;600&display=swap&subset=latin-ext" rel="stylesheet">
-  <link rel="icon" href="assets/logo_uvk.svg"/>
-  <link rel="stylesheet" href="styles.css" />
-</head>
-<body>
-  <a class="skip" href="#main">Přeskočit na obsah</a>
-
-  <!-- Topbar for mobile -->
-  <header class="topbar">
-    <div class="topbar__inner">
-      <img src="assets/logo_uvk.svg" width="96" height="32" alt="Účto v kapse"/>
-      <button class="menu" aria-label="Menu" aria-expanded="false" aria-controls="mobileNav">☰</button>
-    </div>
-    <nav id="mobileNav" class="mobile-nav" hidden>
-      <a href="#home">Domů</a>
-      <a href="#sluzby">Služby</a>
-      <a href="#prubeh">Proces</a>
-      <a href="#cenik">Ceník</a>
-      <a href="#reference">Reference</a>
-      <a href="#faq">FAQ</a>
-      <a href="#kontakt" class="btn btn--primary">Schůzka zdarma</a>
-    </nav>
-  </header>
-
-  <div class="app">
-    <!-- Sticky side nav on desktop -->
-    <aside class="side">
-      <div class="brand">
-        <img src="assets/logo_uvk.svg" width="120" height="40" alt="Účto v kapse"/>
-      </div>
-      <nav class="side-nav" aria-label="Hlavní navigace">
-        <a href="#home" class="active">Domů</a>
-        <a href="#sluzby">Služby</a>
-        <a href="#prubeh">Proces</a>
-        <a href="#cenik">Ceník</a>
-        <a href="#reference">Reference</a>
-        <a href="#faq">FAQ</a>
-        <a href="#kontakt" class="btn btn--primary">Schůzka zdarma</a>
-      </nav>
-      <div class="side__foot">© <span id="year"></span> Účto v kapse</div>
-    </aside>
-
-    <!-- Main content -->
-    <main id="main" class="main">
-      <!-- HERO split canvas -->
-      <section id="home" class="section hero">
-        <div class="hero__content">
-          <h1>Účetnictví a daně pro OSVČ <span class="accent">bez stresu</span></h1>
-          <p class="lead">Od prvního dokladu po přiznání. Čitelné reporty, jasné ceny a podpora, když ji potřebujete.</p>
-          <div class="cta-row">
-            <a class="btn btn--primary" href="#kontakt">Domluvit schůzku</a>
-            <a class="btn btn--ghost" href="#sluzby">Prohlédnout služby</a>
-          </div>
-          <ul class="hero__stats">
-            <li><strong>120+</strong> OSVČ v péči</li>
-            <li><strong>8 let</strong> praxe</li>
-            <li><strong>48 h</strong> SLA odpovědi</li>
-          </ul>
-        </div>
-        <div class="hero__visual" aria-hidden="true"></div>
-      </section>
-
-      <!-- SERVICES: modular cards -->
-      <section id="sluzby" class="section">
-        <header class="section__head">
-          <h2>Služby</h2>
-          <p class="muted">Vyberte si rozsah, my pohlídáme termíny a kvalitu.</p>
-        </header>
-        <div class="grid grid--services">
-          <article class="card card--service">
-            <img src="assets/ico-ledger.svg" alt="" width="40" height="40"/>
-            <h3>Vedení účetnictví / DE</h3>
-            <p>Doklady, banky, reporting. Přehledně a včas.</p>
-          </article>
-          <article class="card card--service">
-            <img src="assets/ico-dph.svg" alt="" width="40" height="40"/>
-            <h3>DPH & hlášení</h3>
-            <p>Registrace, přiznání, kontrolní a souhrnné hlášení.</p>
-          </article>
-          <article class="card card--service">
-            <img src="assets/ico-advice.svg" alt="" width="40" height="40"/>
-            <h3>Poradenství</h3>
-            <p>Optimalizace, konzultace, druhé oči pro vaše rozhodnutí.</p>
-          </article>
-          <article class="card card--service">
-            <img src="assets/ico-shield.svg" alt="" width="40" height="40"/>
-            <h3>Paušální daň</h3>
-            <p>Přihlášení, změny, doporučení pro nejnižší zátěž.</p>
-          </article>
-        </div>
-      </section>
-
-      <!-- PROCESS: vertical steps with lines -->
-      <section id="prubeh" class="section section--alt">
-        <header class="section__head">
-          <h2>Jak to probíhá</h2>
-          <p class="muted">Čtyři kroky od kontaktu po průběžnou péči.</p>
-        </header>
-        <ol class="steps">
-          <li class="step"><span>1</span><div><strong>Kontakt</strong><p>Napište nebo zavolejte, stručně probereme potřeby.</p></div></li>
-          <li class="step"><span>2</span><div><strong>Onboarding</strong><p>Nastavíme předávání dokladů a přístupy.</p></div></li>
-          <li class="step"><span>3</span><div><strong>Zpracování</strong><p>Zaúčtujeme a připravíme podání/hlášení.</p></div></li>
-          <li class="step"><span>4</span><div><strong>Reporting & podpora</strong><p>Pravidelné souhrny a odpovědi do 48 hodin.</p></div></li>
-        </ol>
-      </section>
-
-      <!-- PRICING: glass cards -->
-      <section id="cenik" class="section">
-        <header class="section__head">
-          <h2>Ceník</h2>
-          <p class="muted">Orientační tarify – finální cenu upřesníme po krátké konzultaci.</p>
-        </header>
-        <div class="grid grid--pricing">
-          <article class="price card glass">
-            <h3>Start</h3>
-            <p class="price__tag">od 1 490 Kč / měs.</p>
-            <ul>
-              <li>Daňová evidence</li>
-              <li>Do ~30 dokladů/měs.</li>
-              <li>Měsíční souhrn</li>
-            </ul>
-            <a class="btn btn--ghost" href="#kontakt">Chci Start</a>
-          </article>
-          <article class="price card glass price--hit">
-            <div class="badge">Nejčastější</div>
-            <h3>Standard</h3>
-            <p class="price__tag">od 2 990 Kč / měs.</p>
-            <ul>
-              <li>Účetnictví / DE</li>
-              <li>DPH (měs./čtvrtl.)</li>
-              <li>Reporting</li>
-            </ul>
-            <a class="btn btn--primary" href="#kontakt">Chci Standard</a>
-          </article>
-          <article class="price card glass">
-            <h3>Premium</h3>
-            <p class="price__tag">na míru</p>
-            <ul>
-              <li>Větší objemy</li>
-              <li>Mzdy, sklady</li>
-              <li>Kontroling</li>
-            </ul>
-            <a class="btn btn--ghost" href="#kontakt">Mám zájem</a>
-          </article>
-        </div>
-      </section>
-
-      <!-- REFERENCES -->
-      <section id="reference" class="section section--alt">
-        <header class="section__head">
-          <h2>Reference</h2>
-        </header>
-        <div class="grid grid--refs">
-          <figure class="ref card"><blockquote>„Jasné výstupy, rychlá odezva. Za mě super.“</blockquote><figcaption>Tomáš, programátor</figcaption></figure>
-          <figure class="ref card"><blockquote>„Konečně vím, co kdy odevzdat. DPH bez paniky.“</blockquote><figcaption>Lenka, grafička</figcaption></figure>
-          <figure class="ref card"><blockquote>„Doporučení, která dávají smysl. Šetří čas i nervy.“</blockquote><figcaption>Markéta, e‑shop</figcaption></figure>
-        </div>
-      </section>
-
-      <!-- FAQ -->
-      <section id="faq" class="section">
-        <header class="section__head"><h2>FAQ</h2></header>
-        <div class="faq">
-          <details><summary>Musím do DPH?</summary><div>Závisí na obratu a povaze činnosti (EU apod.). Probereme a navrhneme postup.</div></details>
-          <details><summary>Jak předávat doklady?</summary><div>Drive/e‑mail/appky – domluvíme, co vám sedí. Pošleme šablony.</div></details>
-          <details><summary>Umíte mzdy?</summary><div>Ano, volitelně. Nebo doporučíme ověřeného partnera.</div></details>
-        </div>
-      </section>
-
-      <!-- CONTACT -->
-      <section id="kontakt" class="section section--contact">
-        <div class="contact glass">
-          <h2>Kontakt</h2>
-          <form class="contact__form" action="#" method="post" onsubmit="return false;">
-            <label>Jméno<input required type="text" name="name" placeholder="Vaše jméno"/></label>
-            <label>E‑mail<input required type="email" name="email" placeholder="vas@email.cz"/></label>
-            <label>Telefon (vol.)<input type="tel" name="tel" placeholder="+420 …"/></label>
-            <label>Zpráva<textarea required name="msg" rows="4" placeholder="S čím vám můžeme pomoci?"></textarea></label>
-            <button class="btn btn--primary" type="submit">Odeslat</button>
-            <p class="ok" role="status" aria-live="polite" hidden>Děkujeme! Ozveme se co nejdřív.</p>
-          </form>
-        </div>
-      </section>
-
-      <footer class="foot">
-        <p>© <span id="year2"></span> Účto v kapse</p>
-      </footer>
-    </main>
-  </div>
-
-  <script src="script.js"></script>
-</body>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta
+      name="description"
+      content="Scout — discover city events on a living map, save what you love, and get nudged when it starts."
+    />
+    <meta name="theme-color" content="#0d5c52" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Syne:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <title>Scout — city event discovery</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>
